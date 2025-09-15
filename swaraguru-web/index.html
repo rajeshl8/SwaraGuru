@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#5b4b8a" />
+    <title>SwaraGuru</title>
+    <style>
+      body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0f1020; color: #f3f4f6; }
+      .container { max-width: 900px; margin: 0 auto; padding: 24px; }
+      .card { background: #17182e; border: 1px solid #2a2b55; border-radius: 16px; padding: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+      button { background: #5b4b8a; border: none; color: white; padding: 10px 16px; border-radius: 10px; cursor: pointer; }
+      button:disabled { opacity: .5; cursor: not-allowed; }
+      .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+      .muted { color: #a3a3b5; }
+      .tag { background: #26264a; padding: 4px 8px; border-radius: 8px; font-size: 12px; }
+      .meter { height: 10px; background: #26264a; border-radius: 9999px; overflow: hidden; }
+      .meter>div { height: 100%; background: #63d297; }
+      .pill { border:1px solid #343664; padding: 8px 12px; border-radius: 9999px; display:inline-block; margin-right:8px;}
+      .grid { display:grid; grid-template-columns:1fr; gap:16px; }
+      @media(min-width: 800px){ .grid{ grid-template-columns: 1fr 1fr; } }
+      .swara { display:inline-block; padding:6px 10px; margin:4px; border-radius:8px; background:#22234a; border:1px solid #35376b; }
+      .good { color:#6be0a7; }
+      .bad { color:#ff8a8a; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

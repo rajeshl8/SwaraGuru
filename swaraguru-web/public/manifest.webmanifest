@@ -1,0 +1,9 @@
+{
+  "name": "SwaraGuru",
+  "short_name": "SwaraGuru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f1020",
+  "theme_color": "#5b4b8a",
+  "icons": []
+}
